@@ -1,0 +1,10 @@
+1;Toyota Camry;2022;2.5;28000
+2;Honda Civic;2021;2.0;22000
+3;BMW X5;2023;3.0;65000
+4;Audi A4;2020;2.0;35000
+5;Mercedes-Benz C-Class;2021;2.0;42000
+6;Ford Mustang;2019;5.0;38000
+7;Chevrolet Camaro;2022;6.2;45000
+8;Volkswagen Golf;2018;1.6;18000
+9;Nissan Altima;2020;2.5;24000
+10;Kia Sportage;2022;2.4;27000
